@@ -15,3 +15,9 @@ build
 publish-mavenCentral.sh
 compile_and_install_demo_release.sh
 /publishErrors.txt
+<<<<<<< HEAD
+/maps/release/
+/demo/release/
+
+=======
+>>>>>>> parent of d4ba374... updat scouts app to git
